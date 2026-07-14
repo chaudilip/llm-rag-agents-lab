@@ -290,7 +290,7 @@ Work through `exercises/` in order. Each file tells you what to do at the top.
   six sentences, implement cosine similarity in numpy, and confirm the two
   cat-related sentences land closest together, illustrating section 3.
 - `03_attention_toy.py` — a pure-numpy toy transformer: implement `softmax`
-  and scaled dot-product attention over four hand-picked word-vectors, and
+  and dot-product attention over four hand-picked word-vectors, and
   watch a query end up "mostly about" the word it should be about, matching
   section 4's walk-through.
 - `04_temperature.py` — sample from a toy set of next-token logits at three

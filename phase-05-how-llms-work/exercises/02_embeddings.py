@@ -38,8 +38,8 @@ If this fails:
       pulls in `torch` too, which is a large download -- be patient, and
       make sure you have a few GB of free disk space).
     - Download fails / times out (no internet, corporate proxy blocking
-      Hugging Face) -> set `HF_HUB_OFFLINE=0` off / retry on a network
-      without a blocking proxy, or download the model on another machine and
+      Hugging Face) -> retry on a network without a blocking proxy (e.g. a
+      phone hotspot), or download the model on another machine and
       copy the `~/.cache/huggingface/hub/models--sentence-transformers--
       all-MiniLM-L6-v2` folder over to this machine's cache directory.
     - Disk space errors -> the model + torch together need roughly 1-2 GB

@@ -86,7 +86,7 @@ def softmax(x):
 
 def attention(q, K, V):
     """
-    TODO 2: Compute scaled dot-product attention and return `(output,
+    TODO 2: Compute dot-product attention and return `(output,
     weights)`, where `output` is a 1D array (same shape as one row of V) and
     `weights` is a 1D array of per-word attention weights (shape
     (num_words,), summing to 1).
@@ -103,6 +103,8 @@ def attention(q, K, V):
 
     Hints:
       - `scores = K @ q`
+        (real transformers also divide scores by sqrt(d_k) — "scaled"
+        dot-product attention; omitted here to keep the toy minimal)
       - `weights = softmax(scores)`
       - `output = weights @ V`
       - `return output, weights`

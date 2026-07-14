@@ -25,7 +25,8 @@
 ## 1. Images are arrays
 
 Every image you'll touch in this phase is, underneath, just a NumPy array —
-the same kind of array you used constantly in Phase 01 (Python for Data). A
+the array type that sits underneath every pandas DataFrame you used in
+Phase 01 (Python for Data). A
 color photo is a 3-dimensional array shaped `(height, width, 3)`: one row of
 numbers per pixel row, one column per pixel column, and 3 numbers per pixel
 for its color. Each of those numbers is a **`uint8`** (an unsigned 8-bit
@@ -57,8 +58,8 @@ number per pixel (0 = black, 255 = white). Every image operation you'll do in
 this phase is really just NumPy math on these arrays — resizing is
 resampling the grid, blurring is averaging neighboring pixels, edge detection
 is looking for sudden jumps in pixel value. None of it is magic; it's the
-same array indexing and slicing from Phase 01, applied to a specific kind of
-data.
+same indexing and slicing idea you used on DataFrames in Phase 01, applied to
+raw arrays of pixels.
 
 ## 2. OpenCV basics
 

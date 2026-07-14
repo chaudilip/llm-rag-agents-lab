@@ -28,3 +28,4 @@ data/downloads/
 # Per-exercise generated outputs not already covered above
 eval_results.csv
 passengers.csv
+chat_history.json
