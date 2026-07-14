@@ -24,65 +24,29 @@ in this project's own folder (a new folder you create, separate from
 spouses aboard), `Parch` (parents/children aboard), `Fare`, and `Embarked`
 (port of embarkation).
 
-**Fallback path — no Kaggle account, or offline.** Generate a synthetic
-stand-in with the script below. It's seeded (`random_state=42`), so it
-produces the exact same 400 rows every time you run it, with survival
-probabilities loosely shaped like the real effect (women, 1st class, and
-younger passengers survive more often) plus some deliberately missing `Age`/
-`Embarked` values, so the cleaning step below still has real work to do. Save
-this as a small script (e.g. `generate_synthetic_passengers.py`) in your
-project folder, run it once, and it writes `passengers.csv` next to it — do
-**not** commit the generated CSV (Comma-Separated Values) itself, only the generator script, the same
-way this repo avoids committing large/generated data files.
+**Fallback path — no Kaggle account, or offline.** This phase's folder
+includes a ready-made generator, `generate_synthetic_passengers.py`. Run it
+once:
 
-```python
-import numpy as np
-import pandas as pd
-
-rng = np.random.RandomState(42)
-n = 400
-
-pclass = rng.choice([1, 2, 3], size=n, p=[0.2, 0.3, 0.5])
-sex = rng.choice(["male", "female"], size=n, p=[0.65, 0.35])
-age = np.clip(rng.normal(30, 14, size=n), 0.5, 80).round(1)
-sibsp = rng.choice([0, 1, 2, 3], size=n, p=[0.6, 0.25, 0.1, 0.05])
-parch = rng.choice([0, 1, 2], size=n, p=[0.75, 0.15, 0.1])
-fare = np.clip(rng.normal(35 - (pclass * 8), 15, size=n), 4, 250).round(2)
-embarked = rng.choice(["S", "C", "Q"], size=n, p=[0.7, 0.2, 0.1])
-
-# Survival probability shaped like the real Titanic effect: women, higher
-# class, and younger passengers survive more often.
-p_survive = (
-    0.5
-    + 0.35 * (sex == "female")
-    - 0.15 * (pclass == 3)
-    + 0.08 * (pclass == 1)
-    - 0.002 * age
-)
-p_survive = np.clip(p_survive, 0.05, 0.95)
-survived = (rng.random(n) < p_survive).astype(int)
-
-df = pd.DataFrame({
-    "PassengerId": range(1, n + 1),
-    "Survived": survived,
-    "Pclass": pclass,
-    "Sex": sex,
-    "Age": age,
-    "SibSp": sibsp,
-    "Parch": parch,
-    "Fare": fare,
-    "Embarked": embarked,
-})
-
-# Sprinkle in missing values, like the real dataset has.
-missing_age_idx = rng.choice(n, size=int(n * 0.15), replace=False)
-df.loc[missing_age_idx, "Age"] = np.nan
-missing_emb_idx = rng.choice(n, size=2, replace=False)
-df.loc[missing_emb_idx, "Embarked"] = np.nan
-
-df.to_csv("passengers.csv", index=False)
-print(f"Wrote passengers.csv: {len(df)} rows")
+```powershell
+python phase-03-ml-fundamentals\generate_synthetic_passengers.py
 ```
+
+It writes `passengers.csv` next to itself. It's seeded (`random_state=42`),
+so it produces the exact same 400 rows every time, on any machine, with:
+
+- The same columns as the real dataset minus the text-heavy ones:
+  `PassengerId`, `Survived`, `Pclass`, `Sex`, `Age`, `SibSp`, `Parch`,
+  `Fare`, `Embarked` (no `Name`/`Ticket`/`Cabin`).
+- Survival probabilities loosely shaped like the real effect (women, 1st
+  class, and younger passengers survive more often), so your models have a
+  genuine signal to find.
+- Deliberately missing values (~15% of `Age`, 2 `Embarked`), so the cleaning
+  step below still has real work to do.
+
+Do **not** commit the generated CSV (Comma-Separated Values) file itself —
+only the generator script belongs in git, the same way this repo avoids
+committing large/generated data files.
 
 ## Step 2: Clean the data
 
@@ -220,8 +184,9 @@ A short write-up (in this project's own folder, separate from this
       code the split happens relative to where you compute fill values.
 - [ ] `FINDINGS.md` exists and covers what worked, honest metrics, and what
       you'd try next.
-- [ ] The synthetic-data generator script (if you used the fallback) is
-      committed; the generated `passengers.csv` itself is NOT committed.
+- [ ] The generated `passengers.csv` (if you used the fallback generator) is
+      NOT committed — only `generate_synthetic_passengers.py` (already in this
+      folder) belongs in git.
 
 ## Stretch goals (optional)
 
