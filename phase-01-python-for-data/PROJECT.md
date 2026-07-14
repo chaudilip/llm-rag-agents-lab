@@ -4,7 +4,8 @@ Do this after all four exercises in `exercises/` print `All checks passed!`.
 
 ## What you're building
 
-A command-line tool, `log_analyzer.py` (you write this file yourself — it isn't
+A command-line tool (a CLI, short for Command-Line Interface), `log_analyzer.py`
+(you write this file yourself — it isn't
 provided as a starter), that reads a server log file and reports: how many log
 lines fall at each severity level, which modules log the most, and how many errors
 happened per hour. It's a smaller version of what every real backend team builds to

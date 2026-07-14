@@ -7,8 +7,8 @@
 - How to work with files and folders using `pathlib.Path` instead of raw strings.
 - How to read and write CSV (Comma-Separated Values) and JSON (JavaScript Object
   Notation) with nothing but the Python standard library.
-- How to call a web API with the `requests` library: GET requests, query params,
-  status codes, and timeouts.
+- How to call a web API (Application Programming Interface) with the `requests`
+  library: GET requests, query params, status codes, and timeouts.
 - The core pandas workflow: loading a CSV into a DataFrame, adding columns, filtering
   rows, and grouping-and-aggregating.
 - How to handle messy, real-world data defensively with `try`/`except` and basic
@@ -117,7 +117,8 @@ list). No schema, no class definitions required for the basics.
 
 ## 3. Calling APIs with `requests`
 
-Python's standard library *can* make HTTP requests (`urllib`), but almost nobody
+Python's standard library *can* make HTTP (HyperText Transfer Protocol) requests
+(`urllib`), but almost nobody
 does that by hand — the third-party `requests` package is the de facto standard, the
 same way `axios` (or `fetch`) is the standard way to call APIs from JavaScript.
 
