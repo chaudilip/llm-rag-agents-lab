@@ -28,7 +28,7 @@ This repo lives mostly in the two inner rings (ML fundamentals in Phases 1-3, th
 
 **Where does "AI engineer" sit?** Three related roles get confused constantly:
 
-- **Data engineer** — builds the pipelines that move and clean data (think: ETL jobs, warehouses, schemas). You touch this in Phase 2.
+- **Data engineer** — builds the pipelines that move and clean data (think: ETL — Extract, Transform, Load — jobs, warehouses, schemas). You touch this in Phase 2.
 - **ML engineer / ML researcher** — builds and trains models from scratch (chooses architectures, tunes hyperparameters, runs training loops). You get a taste of this in Phase 3-4, but it's not this repo's main destination.
 - **AI engineer** — builds products **with** already-trained models (mostly LLMs) via APIs and local runtimes: prompting, retrieval, tool/function calling, agents, evals, and production hardening. This is the role this repo is training you for, and it's the fastest-growing of the three because it needs API-and-product skills (which you already have as a web developer) more than it needs deep ML math.
 
@@ -48,7 +48,7 @@ Here's the full map (also in the repo root [`README.md`](../README.md)):
 | 05 — How LLMs Work | Tokens, embeddings, attention, sampling — the internals behind every LLM API call |
 | 06 — LLM APIs (Gemini) | Calling a hosted LLM well: streaming, structured output, function calling |
 | 07 — Local/Offline LLMs | Running models with no internet, no API key, no cost — via Ollama |
-| 08 — RAG | Answering questions from *your* documents instead of the model's training data |
+| 08 — RAG (Retrieval-Augmented Generation) | Answering questions from *your* documents instead of the model's training data |
 | 09 — Agents & Production | LLMs that use tools in a loop, hardened for real users |
 | 10 — Capstone & Senior Track | A portfolio project plus senior-level literacy (evals, security, MLOps) |
 
