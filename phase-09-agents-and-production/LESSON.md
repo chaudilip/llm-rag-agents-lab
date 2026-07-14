@@ -42,7 +42,9 @@ same loop: **propose a tool call -> you execute it -> feed the result back
 If you've built a chatbot with function calling before (Phase 6, LLM APIs),
 you've already seen one call-and-respond cycle. An agent is just that
 cycle wrapped in a loop that keeps going until the model decides it has
-enough information to answer. The model never runs code itself -- it can
+enough information to answer. This phase (like the rest of this repo) uses
+`gemini-2.5-flash` as its running example model; model names rotate over
+time — check https://ai.google.dev/gemini-api/docs/models for current ones. The model never runs code itself -- it can
 only ASK you to run code, by naming a function and its arguments. Your
 code is always the thing that actually executes anything (a calculator, a
 file read, an API call). This is exactly why agents are debuggable: every

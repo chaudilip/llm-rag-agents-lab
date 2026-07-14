@@ -17,10 +17,12 @@ watches an `inbox/` folder for `.txt`/`.md` files and, for each one:
 3. **Classifies urgency** using **model tiering** (Section 5 of
    `LESSON.md`): try a cheap/local classifier FIRST (a simple keyword
    heuristic, or a small local Ollama model from Phase 7 -- either is
-   fine), and only escalate to Gemini if that first pass flags the
-   document as possibly urgent. This mirrors a real cost-control pattern:
-   most documents are routine, so paying for the expensive model on every
-   single one is wasted spend.
+   fine), and only escalate to Gemini (`gemini-2.5-flash` — model names
+   rotate over time; check https://ai.google.dev/gemini-api/docs/models
+   for current ones) if that first pass flags the document as possibly
+   urgent. This mirrors a real cost-control pattern: most documents are
+   routine, so paying for the expensive model on every single one is
+   wasted spend.
 
 Then it appends one row per processed file to `triage.csv` (columns:
 filename, summary, action_items, urgency, processed_at) and moves the
