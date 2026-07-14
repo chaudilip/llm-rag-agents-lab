@@ -1,0 +1,6 @@
+# User-supplied sample photos are local-only; only README.md is committed.
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
