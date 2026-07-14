@@ -1,0 +1,16 @@
+# Phase 07 -- Local / Offline LLMs (Large Language Models) via Ollama.
+#
+# requests: used directly in 01_ollama_api.py to call Ollama's local REST
+#   (Representational State Transfer) API (Application Programming Interface)
+#   by hand -- the same library you'd use to call any HTTP (HyperText
+#   Transfer Protocol) API from Python.
+# ollama:   the official Ollama Python client (a small SDK -- Software
+#   Development Kit -- over that same API), used from 02_local_chat.py
+#   onward once you've seen the raw HTTP underneath it.
+#
+# Gemini (google-genai) is NOT listed here on purpose: 03_model_bakeoff.py's
+# Gemini comparison is optional and imports google.genai lazily only if
+# GEMINI_API_KEY is set. If you want to try that part, also run:
+#   pip install google-genai
+requests
+ollama
