@@ -17,8 +17,8 @@ phases.
 
 In this project's own folder (create it, separate from `exercises/`), create:
 
-- `inbox/` — where new photos arrive. Not committed (see `.gitignore` note in
-  Step 5).
+- `inbox/` — where new photos arrive. Not committed (see the `.gitignore` note
+  in the Acceptance criteria section).
 - `processed/` — where the script moves photos after handling them.
 - `detections.csv` — created by your script on first run, not by hand.
 

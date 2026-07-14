@@ -34,8 +34,8 @@ One line each, grouped by the phase area they belong to. No jargon explaining ja
 ## Local
 
 - **Quantization** — shrinking a model's numbers to lower precision (e.g. 16-bit → 4-bit) so it uses less memory and runs faster, at a small cost to accuracy.
-- **GGUF** — a file format for storing quantized local models, used by tools like Ollama and llama.cpp; think of it as a compressed, portable model file.
-- **VRAM** — the memory on your graphics card (GPU); local models run fastest when they fit entirely in VRAM instead of spilling into regular RAM.
+- **GGUF (GPT-Generated Unified Format)** — a file format for storing quantized local models, used by tools like Ollama and llama.cpp; think of it as a compressed, portable model file.
+- **VRAM (Video Random Access Memory)** — the memory on your graphics card (GPU); local models run fastest when they fit entirely in VRAM instead of spilling into regular RAM.
 - **Ollama** — a tool that downloads, runs, and serves open-weight LLMs on your own machine via a simple local API — like `npm` plus a local dev server, but for models.
 
 ## RAG / Agents
