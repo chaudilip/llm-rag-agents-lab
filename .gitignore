@@ -1,0 +1,26 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python bytecode/cache
+__pycache__/
+
+# Secrets
+.env
+
+# Model weights and vector stores
+*.pt
+*.gguf
+chroma_db/
+
+# Generated outputs
+outputs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local databases
+*.sqlite
+
+# Large downloaded datasets
+data/downloads/
