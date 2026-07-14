@@ -20,7 +20,9 @@ How to run it:
     2. (Optional) set the GEMINI_API_KEY environment variable to also
        include Gemini in the comparison (see Phase 0's 01_env_check.py for
        how that variable gets set). If it's unset, this script skips the
-       Gemini step automatically -- no error, no crash.
+       Gemini step automatically -- no error, no crash. This file uses
+       gemini-2.5-flash; model names rotate over time -- check
+       https://ai.google.dev/gemini-api/docs/models for current ones.
     3. Run:
            python phase-07-local-llms/exercises/03_model_bakeoff.py
     4. When prompted, rate each response from 1 (bad) to 5 (great).
