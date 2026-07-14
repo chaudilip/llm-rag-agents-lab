@@ -27,7 +27,8 @@ feature it's evaluating.
 - How to keep learning once this curriculum ends, and how to evaluate whether
   a new tool or paper is signal or noise.
 - What a senior AI engineer interview actually tests, and how to position the
-  nine phases behind you as a portfolio, not just a list of finished exercises.
+  ten phases behind you (00-09) as a portfolio, not just a list of finished
+  exercises.
 
 ## 1. Evals: the #1 senior skill
 
@@ -318,8 +319,8 @@ instead is exactly the three things this phase covers:
   change, how much wrong output actually costs) rather than reaching for a
   one-size-fits-all favorite tool.
 
-The nine phases behind you are not nine disconnected exercises — they're the
-components of exactly the kind of system this section describes, and your
+The ten phases behind you (00-09) are not ten disconnected exercises — they're
+the components of exactly the kind of system this section describes, and your
 capstone (`CAPSTONE.md`) is where you prove they fit together: data
 engineering and a real warehouse (Phase 02), computer vision (Phase 04),
 classical machine learning judgment (Phase 03), local and cloud model tiering
@@ -332,8 +333,8 @@ single project, is what "senior" sounds like in an interview.
 
 ## Capstone
 
-There is no `exercises/` folder for this phase — the entire phase is the
-capstone. Read `CAPSTONE.md` now: choose one of the three options (or propose
+This phase intentionally ships no `exercises/` folder — the capstone IS the
+exercise, and the entire phase is the capstone. Read `CAPSTONE.md` now: choose one of the three options (or propose
 your own project of equal scope, using the criteria given there), and build it
 using the skills from every phase before this one. Do not start building until
 you've written the eval set (section 1) — that's the point of this whole

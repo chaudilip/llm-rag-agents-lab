@@ -68,6 +68,8 @@ actually use day to day.
 - [ ] A demo script or short screen recording showing: one query answered from
       retrieval alone, one query that triggers the agent tool, and one query
       that triggers each tier (local and cloud) of the routing rule.
+- [ ] Plus everything in the [Portfolio checklist](#portfolio-checklist) at
+      the end of this document.
 
 ### Stretch goals (optional)
 
@@ -137,6 +139,8 @@ approach from Phases 06-07.
 - [ ] A demo script or short screen recording showing at least one normal day
       being summarized correctly and one staged anomaly being correctly
       flagged.
+- [ ] Plus everything in the [Portfolio checklist](#portfolio-checklist) at
+      the end of this document.
 
 ### Stretch goals (optional)
 
@@ -199,6 +203,8 @@ guardrails, and hands back a plain-English summary of the result.
       summarization.
 - [ ] A demo script or short screen recording showing a successful query
       end-to-end, and the guardrail correctly blocking a write-style request.
+- [ ] Plus everything in the [Portfolio checklist](#portfolio-checklist) at
+      the end of this document.
 
 ### Stretch goals (optional)
 
