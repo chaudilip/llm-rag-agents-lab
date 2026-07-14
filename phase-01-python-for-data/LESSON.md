@@ -31,18 +31,22 @@ from pathlib import Path
 folder = Path("phase-01-python-for-data") / "exercises" / "data"
 csv_file = folder / "sales.csv"
 
-print(csv_file)                # phase-01-python-for-data/exercises/data/sales.csv
+print(csv_file)                # phase-01-python-for-data\exercises\data\sales.csv
 print(csv_file.exists())       # True/False — no need to open() and catch an error
 print(csv_file.name)           # "sales.csv"
 print(csv_file.suffix)         # ".csv"
 print(csv_file.parent)         # the folder containing it
 ```
 
+(That printed output is what you'll see on Windows — printing a `Path` always uses
+the OS-native separator, so the same code prints forward slashes on Linux/Mac.)
+
 Why not string paths:
 
 - **Cross-platform separators.** Windows uses `\`, Linux/Mac use `/`. `Path` handles
-  this for you — the `/` operator above builds a correct path on whatever OS you're
-  on, so code you write on Windows still works if you ever run it elsewhere.
+  this for you — the `/` operator above builds a correct path on whatever OS
+  (Operating System) you're on, so code you write on Windows still works if you
+  ever run it elsewhere.
 - **Built-in checks and operations.** `.exists()`, `.is_file()`, `.is_dir()`,
   `.mkdir()`, `.glob()` — these all read better and fail more predictably than
   wrapping `os.path` string functions.
@@ -163,8 +167,9 @@ default for a simple JSON API.
 ## 4. pandas core
 
 pandas is a data-analysis library built around the **DataFrame** — think of it as a
-SQL table or an Excel sheet living in memory: rows, named columns, and a rich set of
-operations for filtering, grouping, and aggregating without writing a single loop.
+SQL (Structured Query Language) table or an Excel sheet living in memory: rows,
+named columns, and a rich set of operations for filtering, grouping, and
+aggregating without writing a single loop.
 
 ```python
 import pandas as pd

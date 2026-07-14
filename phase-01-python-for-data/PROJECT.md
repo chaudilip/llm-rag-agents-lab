@@ -88,7 +88,7 @@ python log_analyzer.py sample.log --json
 information as a single JSON object to stdout instead of the human-readable
 report — this is what makes the tool scriptable (pipeable into `jq`, or read by
 another program), the same reason a real API offers a JSON response instead of
-only an HTML page.
+only an HTML (HyperText Markup Language) page.
 
 ## Acceptance criteria
 

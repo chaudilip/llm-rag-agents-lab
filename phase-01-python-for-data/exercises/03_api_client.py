@@ -23,7 +23,8 @@ What success looks like:
 
 If this fails:
     - `NotImplementedError: TODO ...` -> implement `get_current_temperature`
-      first; read its docstring for the exact URL and JSON shape.
+      first; read its docstring for the exact URL (Uniform Resource Locator)
+      and JSON shape.
     - No internet connection / the self-check hangs or raises a connection
       error -> this exercise needs network access, unlike 01, 02, and 04.
       If you're offline, set an environment variable to skip the live call
