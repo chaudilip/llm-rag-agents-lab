@@ -132,7 +132,9 @@ if __name__ == "__main__":
         f"Expected 5 chunks from a 100-char text with size=30/overlap=10 "
         f"(step=20 -> starts at 0,20,40,60,80), got {len(fixed_chunks)}"
     )
-    assert len(fixed_chunks[0]) == 30, f"Expected chunk 0 to be 30 chars, got {len(fixed_chunks[0])}"
+    assert len(fixed_chunks[0]) == 30, (
+        f"Expected chunk 0 to be 30 chars, got {len(fixed_chunks[0])}"
+    )
     assert len(fixed_chunks[-1]) == 20, (
         f"Expected the last chunk to be 20 chars (100 - 80 remaining), got {len(fixed_chunks[-1])}"
     )
@@ -163,8 +165,12 @@ if __name__ == "__main__":
     assert "Paragraph one" in para_chunks[0] and "Paragraph two" in para_chunks[0], (
         "Expected chunk 0 to contain BOTH paragraph one and paragraph two merged together"
     )
-    assert "Paragraph three" in para_chunks[1], "Expected chunk 1 to be paragraph three alone"
-    assert "Paragraph four" in para_chunks[2], "Expected chunk 2 to be paragraph four alone"
+    assert "Paragraph three" in para_chunks[1], (
+        "Expected chunk 1 to be paragraph three alone"
+    )
+    assert "Paragraph four" in para_chunks[2], (
+        "Expected chunk 2 to be paragraph four alone"
+    )
     for c in para_chunks:
         assert len(c) <= 120, f"Chunk exceeded max_chars=120: len={len(c)}"
     print("OK chunk_paragraphs: 3 chunks, correct merges, none exceed max_chars\n")

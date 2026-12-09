@@ -33,7 +33,7 @@ import os
 import sys
 
 
-def check_python(min_major=3, min_minor=11):
+def check_python(min_major=3, min_minor=11) -> bool:
     """
     TODO 1: Return True if the currently running Python interpreter is at
     least version `min_major`.`min_minor`, otherwise return False.
@@ -44,7 +44,14 @@ def check_python(min_major=3, min_minor=11):
         `sys.version_info` directly against `(min_major, min_minor)`
         without unpacking anything yourself.
     """
-    raise NotImplementedError("TODO 1: implement check_python using sys.version_info")
+    try:
+        currSys = sys.version_info
+        if(currSys.major >= min_major and currSys.minor >= min_minor):
+            return True
+        else:
+            return False
+    except Exception as e:
+        raise NotImplementedError("TODO 1: implement check_python using sys.version_info")
 
 
 def gemini_key_status():
