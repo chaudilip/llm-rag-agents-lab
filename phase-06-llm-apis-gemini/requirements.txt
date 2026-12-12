@@ -1,5 +1,0 @@
-# Phase 06 needs Google's Gen AI Software Development Kit (SDK) to call
-# Gemini, plus pydantic for validating structured (JSON) output against a
-# schema. Both are free to install and use on Gemini's free API tier.
-google-genai
-pydantic

@@ -1,4 +1,0 @@
-# Phase 05 dependencies — installed via: pip install -r requirements.txt
-tiktoken>=0.7
-sentence-transformers>=3.0
-numpy>=1.26

@@ -22,10 +22,13 @@ outputs/
 # Local databases
 *.sqlite
 
-# Large downloaded datasets
-data/downloads/
+# Your own datasets and documents (may be private)
+data/
 
-# Per-exercise generated outputs not already covered above
-eval_results.csv
-passengers.csv
-chat_history.json
+# Editor and tool folders
+.idea/
+.qodo/
+
+# Front-end builds
+node_modules/
+dist/

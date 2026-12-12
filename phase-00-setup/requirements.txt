@@ -1,3 +1,0 @@
-# Phase 00 needs no third-party packages — everything here uses only the
-# Python standard library (sys, os, ctypes, platform, subprocess, shutil).
-# Nothing to install for this phase.

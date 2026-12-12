@@ -1,9 +1,0 @@
-# Phase 04 dependencies — installed via: pip install -r requirements.txt
-#
-# opencv-python is pinned below 5.0 on purpose: OpenCV 5.0 removed the
-# classic CascadeClassifier class (the Haar cascade face detector used in
-# Exercise 2) from its Python bindings, so installing "latest" would break
-# that exercise with `AttributeError: module 'cv2' has no attribute
-# 'CascadeClassifier'`. See 02_face_detect.py's "If this fails" section.
-opencv-python>=4.9,<5
-ultralytics>=8.3
